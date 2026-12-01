@@ -1,6 +1,6 @@
 cask "shakeout" do
-  version "0.2.0"
-  sha256 "408e61cbbe8788371338d2b4b18d45a7ab37c7039638da7a5974bf68c4e242af"
+  version "0.2.1"
+  sha256 "4a87350b7e8a816dc9c3d85c1364ded1ef5d9f136a7c6e2f191a9ac01416113f"
 
   url "https://github.com/roberts-pumpurs/homebrew-tap/releases/download/shakeout-v#{version}/shakeout-#{version}.dmg"
   name "Shakeout"
